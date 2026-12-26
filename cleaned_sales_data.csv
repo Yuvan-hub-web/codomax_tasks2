@@ -1,0 +1,16 @@
+Order_ID,Order_Date,Product,Category,Quantity,Unit_Price,City
+ORD001,2026-01-05,Laptop,Electronics,2,45000,Madurai
+ORD002,2026-01-08,Mouse,Accessories,5,500,Chennai
+ORD003,2026-01-12,Keyboard,Accessories,3,1200,Trichy
+ORD004,2026-01-15,Monitor,Electronics,2,12000,Madurai
+ORD005,2026-02-03,Laptop,Electronics,1,45000,Chennai
+ORD006,2026-02-10,Mouse,Accessories,8,500,Coimbatore
+ORD007,2026-02-18,Keyboard,Accessories,4,1200,Madurai
+ORD008,2026-03-02,Monitor,Electronics,3,12000,Chennai
+ORD009,2026-03-12,Laptop,Electronics,2,45000,Trichy
+ORD010,2026-03-20,Mouse,Accessories,10,500,Madurai
+ORD011,2026-04-05,Keyboard,Accessories,5,1200,Chennai
+ORD012,2026-04-15,Monitor,Electronics,1,12000,Coimbatore
+ORD013,2026-04-20,Laptop,Electronics,1,45000,Madurai
+ORD014,2026-05-03,Mouse,Accessories,6,500,Trichy
+ORD015,2026-05-15,Keyboard,Accessories,3,1200,Unknown
